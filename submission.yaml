@@ -1,0 +1,4 @@
+name: starwing-ple-harness
+model_api: google-cloud/gemini-4-neon
+install: pip install -r requirements.txt
+serve: python serve.py
